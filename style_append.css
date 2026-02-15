@@ -1,0 +1,86 @@
+/* Main Chart Container */
+.chart-wrapper {
+    flex: 1 1 auto;
+    /* Allow grow and shrink */
+    min-height: 0;
+    /* Crucial for nested flex scrolling/resizing */
+    position: relative;
+    background: #000;
+    overflow: hidden;
+    display: flex;
+    /* Ensure internal centering or sizing if needed */
+    flex-direction: column;
+}
+
+#chart-main {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    /* Fallback */
+}
+
+/* Oscillator Panel (Bottom) */
+.oscillator-panel {
+    height: 150px;
+    background: var(--bg-panel);
+    border-top: 1px solid var(--border-color);
+    position: relative;
+}
+
+#chart-oscillator {
+    width: 100%;
+    height: 100%;
+}
+
+.panel-label {
+    position: absolute;
+    top: 5px;
+    left: 10px;
+    font-size: 10px;
+    color: var(--text-dim);
+    z-index: 5;
+    pointer-events: none;
+}
+
+/* Timeframes */
+.timeframe-selector {
+    display: flex;
+    gap: 5px;
+}
+
+.tf-btn {
+    padding: 4px 10px;
+    font-size: 12px;
+    color: var(--text-dim);
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.tf-btn:hover {
+    background: var(--bg-panel-light);
+    color: white;
+}
+
+.tf-btn.active {
+    background: var(--wolf-blue);
+    color: white;
+}
+
+/* Signal Details in Box */
+.signal-details {
+    margin-top: 10px;
+    font-size: 11px;
+    text-align: left;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 10px;
+    color: #ccc;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.signal-details span {
+    float: right;
+    font-family: monospace;
+    color: var(--wolf-teal);
+}
